@@ -2,8 +2,8 @@ import SideNavLayout from "@/components/layout/SideNavLayout";
 import Seo from "@/components/common/Seo";
 import ImageCarousel from "@/components/common/ImageCarousel";
 import { GetStaticProps } from "next";
-import fetchContent from "@/lib/strapi/fetchContent";
-import StrapiImage from "@/components/common/StrapiImage";
+import getContent from "@/lib/getContent";
+import MediaImage from "@/components/common/MediaImage";
 import { shuffleArray } from "@/lib/helpers";
 
 export default function Home({ photography }) {
@@ -23,7 +23,7 @@ export default function Home({ photography }) {
       </SideNavLayout>
       <div className="mt-12 md:hidden">
         {shuffledPhotography.map((photo, i) => (
-          <StrapiImage {...photo} key={i} />
+          <MediaImage {...photo} key={i} />
         ))}
       </div>
     </>
@@ -31,7 +31,7 @@ export default function Home({ photography }) {
 }
 
 export const getStaticProps: GetStaticProps = async () => {
-  const photography = await fetchContent("photography");
+  const photography = getContent("photography");
   return {
     props: {
       photography,

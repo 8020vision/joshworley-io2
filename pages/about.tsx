@@ -1,5 +1,5 @@
 import { GetStaticProps } from "next";
-import fetchContent from "@/lib/strapi/fetchContent";
+import getContent from "@/lib/getContent";
 import PageLayout from "@/components/layout/PageLayout";
 import LabelContent from "@/components/common/LabelContent";
 import Divider from "@/components/common/Divider";
@@ -60,8 +60,8 @@ export default function Home({ about, educations }) {
 }
 
 export const getStaticProps: GetStaticProps = async () => {
-  const about = await fetchContent("about");
-  const educations = await fetchContent("educations");
+  const about = getContent("about");
+  const educations = getContent("educations");
 
   return {
     props: {

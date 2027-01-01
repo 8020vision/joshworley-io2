@@ -1,5 +1,5 @@
 import { GetStaticProps } from "next";
-import fetchContent from "@/lib/strapi/fetchContent";
+import getContent from "@/lib/getContent";
 import PageLayout from "@/components/layout/PageLayout";
 import TitleDescription from "@/components/common/TitleDescription";
 import Technology from "@/components/common/Technology";
@@ -42,7 +42,7 @@ export default function Page({ technologies }) {
 }
 
 export const getStaticProps: GetStaticProps = async () => {
-  const technologies = await fetchContent("technologies");
+  const technologies = getContent("technologies");
 
   return {
     props: {

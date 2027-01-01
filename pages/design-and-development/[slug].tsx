@@ -1,5 +1,5 @@
 import { GetStaticProps } from "next";
-import fetchContent from "@/lib/strapi/fetchContent";
+import getContent from "@/lib/getContent";
 import PageLayout from "@/components/layout/PageLayout";
 import { useRouter } from "next/router";
 import LabelContent from "@/components/common/LabelContent";
@@ -8,7 +8,7 @@ import BlurredBackground from "@/components/layout/BlurredBackground";
 import Seo from "@/components/common/Seo";
 import { truncateString } from "@/lib/helpers";
 import SideNavLayout from "@/components/layout/SideNavLayout";
-import StrapiImage from "@/components/common/StrapiImage";
+import MediaImage from "@/components/common/MediaImage";
 import BlockRendererClient from "@/components/common/BlockRendererClient";
 
 export default function Page({ projects }) {
@@ -17,12 +17,12 @@ export default function Page({ projects }) {
 
   const pageContent = projects.filter(page => slug === page.slug)[0];
 
-  const cover = pageContent.cover && <StrapiImage {...pageContent.cover.data} />;
+  const cover = pageContent.cover && <MediaImage {...pageContent.cover.data} />;
 
   const aside = (
     <div className="grid grid-cols-[160px_1fr] gap-8 lg:block">
       <div className="w-[160px]">
-        <StrapiImage {...pageContent.logo.data} />
+        <MediaImage {...pageContent.logo.data} />
       </div>
       <LabelContent label="Technologies" relation={pageContent.technologies} className="lg:mt-12" />
     </div>
@@ -71,7 +71,7 @@ export default function Page({ projects }) {
 }
 
 export const getStaticPaths = async () => {
-  const projects = await fetchContent("projects");
+  const projects = getContent("projects");
   const _projects = projects?.data?.map(project => {
     return project.attributes;
   });
@@ -85,7 +85,7 @@ export const getStaticPaths = async () => {
 };
 
 export const getStaticProps: GetStaticProps = async () => {
-  const data = await fetchContent("projects");
+  const data = getContent("projects");
   const projects = data?.data?.map(project => {
     return project.attributes;
   });

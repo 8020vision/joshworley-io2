@@ -34,7 +34,7 @@ export interface Media {
   };
 }
 
-export default function StrapiImage({ attributes, className }: { attributes: Media["attributes"]; className?: string }) {
+export default function MediaImage({ attributes, className }: { attributes: Media["attributes"]; className?: string }) {
   const { alternativeText, height, url, width } = attributes;
 
   return <Image src={`${url}`} alt={alternativeText} height={height} width={width} className={className} />;

@@ -22,6 +22,15 @@ The `pages/api` directory is mapped to `/api/*`. Files in this directory are tre
 
 This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 
+## Editing content
+
+Site content is stored in this repository, with no CMS or API behind it.
+
+- `content/*.json` holds the projects, technologies, photography, education and about page content.
+- `public/media` holds the images that those files reference.
+
+To change something, edit the JSON or add an image, then commit. Vercel rebuilds the site.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

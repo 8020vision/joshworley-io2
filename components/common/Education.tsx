@@ -1,11 +1,11 @@
-import StrapiImage from "@/components/common/StrapiImage";
+import MediaImage from "@/components/common/MediaImage";
 
 export default function Education({ education }) {
   const { certification, date_display, location, logo, name } = education;
   return (
     <div className="flex grid-cols-[64px_1fr] items-center gap-2 md:gap-3">
       <div>
-        <StrapiImage {...logo.data} className="w-20 rounded-lg" />
+        <MediaImage {...logo.data} className="w-20 rounded-lg" />
       </div>
       <div className="w-full md:flex md:justify-between">
         <div>

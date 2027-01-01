@@ -1,0 +1,140 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "attributes": {
+        "name": "Real Vision",
+        "date": "2024-07-01",
+        "date_display": "Jul 2023 - Aug 2023",
+        "certification": "The Real Vision Investment Course",
+        "location": "Online",
+        "createdAt": "2024-02-06T20:15:40.530Z",
+        "updatedAt": "2024-02-06T20:15:41.811Z",
+        "publishedAt": "2024-02-06T20:15:41.806Z",
+        "logo": {
+          "data": {
+            "id": 65,
+            "attributes": {
+              "name": "Real Vision.png",
+              "alternativeText": "Real Vision Logo",
+              "caption": null,
+              "width": 240,
+              "height": 240,
+              "hash": "f58d97ef93c45705b62c1d610feefac5",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 1.96,
+              "url": "/media/f58d97ef93c45705b62c1d610feefac5.png",
+              "createdAt": "2024-02-06T20:15:19.056Z",
+              "updatedAt": "2024-02-06T20:15:35.398Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "name": "Codecademy",
+        "date": "2023-08-01",
+        "date_display": "Aug 2020 – Jan 2021",
+        "certification": "Front-End Engineer Career Path (350-hour intensive course)",
+        "location": "Online",
+        "createdAt": "2024-02-06T20:16:24.582Z",
+        "updatedAt": "2024-02-06T20:16:25.741Z",
+        "publishedAt": "2024-02-06T20:16:25.737Z",
+        "logo": {
+          "data": {
+            "id": 62,
+            "attributes": {
+              "name": "Codecademy.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 240,
+              "height": 240,
+              "hash": "5d11b5decd3f7b019708bd3542200491",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 1.36,
+              "url": "/media/5d11b5decd3f7b019708bd3542200491.png",
+              "createdAt": "2024-02-06T20:15:19.009Z",
+              "updatedAt": "2024-02-06T20:15:19.009Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "name": "Sophia University",
+        "date": "2014-09-01",
+        "date_display": "Sep 2014 – Aug 2015",
+        "certification": "1-year Bilateral Exchange Program",
+        "location": "Yotsuya, Tokyo",
+        "createdAt": "2024-02-06T20:17:23.243Z",
+        "updatedAt": "2024-02-06T20:17:25.930Z",
+        "publishedAt": "2024-02-06T20:17:25.925Z",
+        "logo": {
+          "data": {
+            "id": 63,
+            "attributes": {
+              "name": "Sophia.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 240,
+              "height": 240,
+              "hash": "6313ef4934b6fadfb749e763fd798547",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 7.25,
+              "url": "/media/6313ef4934b6fadfb749e763fd798547.png",
+              "createdAt": "2024-02-06T20:15:19.036Z",
+              "updatedAt": "2024-02-06T20:16:38.265Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "name": "Carlson School of Management, University of Minnesota",
+        "date": "2010-08-01",
+        "date_display": "Sep 2010 - Jun 2014",
+        "certification": "BS Marketing, East Asian Studies Minor",
+        "location": "Minneapolis, Minnesota",
+        "createdAt": "2024-02-06T20:18:19.344Z",
+        "updatedAt": "2024-02-06T20:18:20.792Z",
+        "publishedAt": "2024-02-06T20:18:20.787Z",
+        "logo": {
+          "data": {
+            "id": 64,
+            "attributes": {
+              "name": "Carlson.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 240,
+              "height": 240,
+              "hash": "15ea4fe1832e92ec8d74541488808129",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 1.55,
+              "url": "/media/15ea4fe1832e92ec8d74541488808129.png",
+              "createdAt": "2024-02-06T20:15:19.042Z",
+              "updatedAt": "2024-02-06T20:15:19.042Z"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 50,
+      "pageCount": 1,
+      "total": 4
+    }
+  }
+}

@@ -3,8 +3,8 @@
 import React, { FC } from "react";
 import { Carousel } from "react-responsive-carousel";
 import "react-responsive-carousel/lib/styles/carousel.min.css";
-import StrapiImage from "@/components/common/StrapiImage";
-import { Media as MediaInterface } from "@/components/common/StrapiImage";
+import MediaImage from "@/components/common/MediaImage";
+import { Media as MediaInterface } from "@/components/common/MediaImage";
 
 interface ImageCarouselProps {
   images: MediaInterface[];
@@ -28,7 +28,7 @@ const ImageCarousel: FC<ImageCarouselProps> = ({ images }) => {
       renderThumbs={() =>
         images.map((photo, i) => (
           <div className="h-[48px]" key={i}>
-            <StrapiImage key={i} {...photo} />
+            <MediaImage key={i} {...photo} />
           </div>
         ))
       }
@@ -39,7 +39,7 @@ const ImageCarousel: FC<ImageCarouselProps> = ({ images }) => {
           key={i}
           style={{ maxHeight: "calc(100vh - 10px)" }} // Inline style for height
         >
-          <StrapiImage
+          <MediaImage
             {...photo}
             className="max-w-screen mx-auto max-h-[calc(100vh-80px)] object-contain" // Using object-contain to maintain aspect ratio
           />
